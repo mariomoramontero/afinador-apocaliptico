@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Afinador Apocalíptico</string>
+    <string name="note_none">—</string>
+    <string name="note_current">%1$s%2$d</string>
+    <string name="status_waiting">Escuchando… toca una cuerda</string>
+    <string name="status_permission">Permite el acceso al micrófono para afinar.</string>
+    <string name="status_audio_unsupported">El dispositivo no admite la captura de audio necesaria.</string>
+    <string name="status_mic_initialize_failed">No se pudo inicializar el micrófono.</string>
+    <string name="status_mic_prepare_failed">No se pudo preparar el micrófono: %1$s</string>
+    <string name="status_capture_failed">No se pudo capturar audio: %1$s</string>
+    <string name="status_capture_error">La captura terminó con un error: %1$s</string>
+    <string name="error_unknown">error desconocido</string>
+    <string name="status_stopped">Afinación detenida</string>
+    <string name="status_app_close">Afinación detenida al cerrar la app</string>
+    <string name="status_pitch_in_tune">%1$.1f Hz   ·   AFINADA (%2$+.0f cents)</string>
+    <string name="status_pitch_low">%1$.1f Hz   ·   BAJA -%2$.0f cents</string>
+    <string name="status_pitch_high">%1$.1f Hz   ·   ALTA +%2$.0f cents</string>
+</resources>
